@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pragati Shivaji Mate Portfolio</title>
+
+<style>
+
+/* SMOOTH SCROLL */
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0a192f;
+    color:white;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:40px;
+    animation: fadeIn 1.5s ease;
+}
+
+header h1{
+    color:#38bdf8;
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+}
+
+/* NAVBAR */
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* SECTIONS */
+section{
+    padding:50px;
+}
+
+/* HEADINGS */
+h2{
+    color:#38bdf8;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+/* ABOUT */
+.about p{
+    max-width:900px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* BUTTON */
+.btn{
+    background:#38bdf8;
+    color:black;
+    padding:12px 25px;
+    border-radius:10px;
+    display:inline-block;
+    margin-top:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:white;
+}
+
+/* SKILLS */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skill-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    width:250px;
+    transition:0.4s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 15px #38bdf8;
+}
+
+.skill-card h3{
+    color:#38bdf8;
+}
+
+/* PROJECTS */
+.projects{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    width:280px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+/* CONTACT */
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#081120;
+    margin-top:30px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .projects{
+        flex-direction:column;
+    }
+
+    .skills-container{
+        flex-direction:column;
+    }
+
+    .card,
+    .skill-card{
+        width:100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<h1>Pragati Shivaji Mate</h1>
+
+<p>1st Year B.Tech Student</p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello! I am <b>Pragati Shivaji Mate</b>, a passionate and enthusiastic 1st year B.Tech student who is deeply interested in technology, programming, and web development. I enjoy learning new concepts and improving my technical skills through projects and practical implementation.
+</p>
+
+<p>
+I am currently exploring different programming languages, database management systems, and modern web technologies. I love solving logical problems and creating creative projects that improve my understanding of software development.
+</p>
+
+<p>
+My goal is to become a skilled software developer and continuously grow in the field of technology. I believe in hard work, consistency, and learning through experience. Apart from academics, I also enjoy designing user-friendly interfaces and building interactive websites.
+</p>
+
+<div class="btn">Contact Me</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">
+<h3>HTML</h3>
+<p>
+HTML is used to create the structure of web pages. I use HTML to design webpages with headings, paragraphs, images, links, forms, and other website elements.
+</p>
+</div>
+
+<div class="skill-card">
+<h3>CSS</h3>
+<p>
+CSS is used for styling webpages. I use CSS to add colors, layouts, animations, hover effects, responsive design, and attractive user interfaces.
+</p>
+</div>
+
+<div class="skill-card">
+<h3>Python</h3>
+<p>
+Python is a powerful programming language used for problem-solving and application development. I use Python for creating calculator programs and learning programming concepts.
+</p>
+</div>
+
+<div class="skill-card">
+<h3>C Programming</h3>
+<p>
+C language helps in understanding programming fundamentals like loops, functions, arrays, and logic building. I used C language in my mini banking system project.
+</p>
+</div>
+
+<div class="skill-card">
+<h3>SQL</h3>
+<p>
+SQL is used for database management. I use SQL to store, manage, update, delete, and search data in database-based projects.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<h3>Student Database System</h3>
+
+<p>
+The Student Database System is an SQL-based project developed to manage student records efficiently. This project allows users to insert, update, delete, and search student information in a structured database.
+</p>
+
+<p>
+It helped me understand database management concepts, SQL queries, and data handling operations.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Python Calculator</h3>
+
+<p>
+The Python Calculator is a simple application developed using Python programming language. It performs arithmetic operations like addition, subtraction, multiplication, and division.
+</p>
+
+<p>
+This project improved my understanding of functions, conditional statements, and user input handling in Python.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+This personal portfolio website is created using HTML and CSS to showcase my skills, projects, and achievements in a professional way.
+</p>
+
+<p>
+The website includes responsive design, hover effects, smooth scrolling, and modern UI styling to create a visually attractive user experience.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Mini Banking System</h3>
+
+<p>
+The Mini Banking System is a console-based project developed using C programming language. It performs basic banking operations like account creation, balance checking, deposit, and withdrawal.
+</p>
+
+<p>
+This project helped me improve my logic-building and programming fundamentals using functions and conditional statements.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: pragati@example.com</p>
+<p>Phone: 1234567890</p>
+<p>Location: Pune, Maharashtra</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<p>© 2026 Pragati Shivaji Mate | Digital Portfolio</p>
+
+</footer>
+
+</body>
+</html>
